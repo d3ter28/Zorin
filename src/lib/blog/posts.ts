@@ -24,6 +24,143 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "pricing-analysis",
+    title: "How to Do a Pricing Analysis for Your Online Store",
+    excerpt:
+      "A six-step pricing analysis for online stores: realized price, margin, discount leakage, profit share and price response, plus a worked 5-product example.",
+    date: "2026-11-29",
+    readingTime: "7 min read",
+    category: "Pricing Strategy",
+    author: {
+      name: "Dexter",
+      bio: "Dexter writes practical pricing guides for ecommerce sellers at Zorin.",
+    },
+    content: `
+<p class="intro">A pricing analysis is a structured review of what each product really sells for, what it earns and how its sales respond to price. For an online store it takes six steps: export 90 days of orders, calculate the realized price and margin per product, measure discount leakage, rank products by profit contribution, check how sales moved after past price changes, and turn the findings into a short list of price changes to test. Most stores can do it in a spreadsheet in an afternoon.</p>
+
+<h2>Why Run a Pricing Analysis</h2>
+<p>Prices drift. Costs rise, discount codes pile up and competitors move, while the price on the product page stays where it was set at launch. Large retailers review prices constantly: research by Alberto Cavallo summarized by the <a href="https://www.nber.org/digest/jan19/e-commerce-and-pricing-behavior-traditional-retailers" target="_blank" rel="noopener noreferrer">NBER</a> found the share of products changing price each month at big US multi-channel retailers roughly doubled, from about 15% in 2008-10 to almost 30% in 2014-17.</p>
+<p>The payoff from getting price right is large because it goes almost straight to profit. McKinsey's analysis of the average S&amp;P 1500 company found that a <a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-power-of-pricing" target="_blank" rel="noopener noreferrer">1% price increase, with volume unchanged, raised operating profit by about 8%</a>. And plans aren't the same as results: <a href="https://www.simon-kucher.com/en/insights/global-pricing-study-2025" target="_blank" rel="noopener noreferrer">Simon-Kucher's Global Pricing Study 2025</a> found companies realize less than half of the price increases they plan. A pricing analysis shows you where that gap is in your own store.</p>
+
+<h2>Step 1: Export the Data</h2>
+<p>You need three things for each product over the last 90 days (longer if sales are slow or seasonal):</p>
+<ul>
+<li><strong>Orders by product:</strong> units sold and net revenue after discounts. On Shopify, the sales-by-product report or an orders export works; on WooCommerce, the orders export or analytics reports.</li>
+<li><strong>Current list price</strong> for each product.</li>
+<li><strong>Landed cost per unit:</strong> product cost plus inbound freight and duty. If you don't track this yet, start here, because every margin figure depends on it.</li>
+</ul>
+<p>Also note the dates of any price changes and sales events in the period. You'll need them in step 5.</p>
+
+<h2>Step 2: Calculate Realized Price and Margin</h2>
+<p>The realized price is what customers actually paid on average: net revenue divided by units sold. It's almost always below the list price because of discount codes, sales and bundles. Then calculate gross profit and gross margin from the realized price, not the list price:</p>
+<ul>
+<li><strong>Realized price</strong> = net revenue ÷ units sold</li>
+<li><strong>Gross profit</strong> = (realized price − landed cost) × units sold</li>
+<li><strong>Gross margin</strong> = gross profit ÷ net revenue</li>
+</ul>
+<p>If margin and markup get mixed up in your spreadsheet, see <a href="/blog/margin-vs-markup">margin vs markup</a> for the formulas.</p>
+
+<h2>Step 3: Measure Discount Leakage</h2>
+<p>Discount leakage is the gap between the list price and the realized price, as a percentage of the list price. It shows how much of each product's price never reaches you. Leakage above about 10% on a product that isn't on a planned sale usually means codes are being used more widely than intended, or the product only sells when discounted.</p>
+
+<h2>Worked Example: A Five-Product Store</h2>
+<p>Here's a 90-day analysis for a small apparel store:</p>
+<table>
+  <thead>
+    <tr><th>Product</th><th>List price</th><th>Realized price</th><th>Leakage</th><th>Landed cost</th><th>Units</th><th>Gross profit</th><th>Margin</th><th>Share of profit</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>T-shirt</td><td>$28</td><td>$27.00</td><td>3.6%</td><td>$10</td><td>2,400</td><td>$40,800</td><td>63.0%</td><td>42.8%</td></tr>
+    <tr><td>Hoodie</td><td>$60</td><td>$51.00</td><td>15.0%</td><td>$22</td><td>900</td><td>$26,100</td><td>56.9%</td><td>27.4%</td></tr>
+    <tr><td>Socks</td><td>$12</td><td>$11.50</td><td>4.2%</td><td>$4</td><td>1,500</td><td>$11,250</td><td>65.2%</td><td>11.8%</td></tr>
+    <tr><td>Jacket</td><td>$140</td><td>$132.00</td><td>5.7%</td><td>$70</td><td>180</td><td>$11,160</td><td>47.0%</td><td>11.7%</td></tr>
+    <tr><td>Cap</td><td>$25</td><td>$19.00</td><td>24.0%</td><td>$9</td><td>600</td><td>$6,000</td><td>52.6%</td><td>6.3%</td></tr>
+    <tr><td><strong>Total</strong></td><td></td><td></td><td></td><td></td><td></td><td><strong>$95,310</strong></td><td><strong>58.4%</strong></td><td>100%</td></tr>
+  </tbody>
+</table>
+<p>Three findings stand out:</p>
+<ol>
+<li><strong>The hoodie leaks the most money.</strong> At 15% leakage over 900 units, discounts cost $8,100 in the period, more than any other product, on the second-biggest profit earner.</li>
+<li><strong>The cap barely sells at full price.</strong> 24% leakage means most caps sell discounted. Either the list price is set above what buyers will pay, or the cap is being used as a discount sweetener.</li>
+<li><strong>The T-shirt is the profit engine.</strong> It earns 43% of gross profit with almost no discounting, so it's the product where a small price change matters most, in either direction.</li>
+</ol>
+
+<h2>Step 4: Rank Products by Profit Contribution</h2>
+<p>Sort products by gross profit, not revenue. A small number of products usually earn most of the profit; in the example, two products earn 70%. Those are where pricing attention pays back first. Products with high revenue but thin margin are candidates for a price or cost review, and products with low revenue and low margin may not need much attention at all.</p>
+
+<h2>Step 5: Check How Sales Moved After Past Price Changes</h2>
+<p>Your own history is the best evidence of how customers respond to price. For any product whose price changed in the period, compare average weekly units before and after, and calculate a simple elasticity:</p>
+<p><strong>Elasticity = % change in units ÷ % change in price</strong></p>
+<p>In the example, the T-shirt went from $25 to $28 (+12%) earlier in the year, and weekly sales moved from 200 to 185 units (−7.5%). That's an elasticity of about −0.62: sales fell much less than the price rose, so demand for this product is fairly insensitive to price. A further 5% rise to about $28.35 realized would cut units by roughly 3% and lift gross profit for the period from $40,800 to about $42,700.</p>
+<p>Check for anything else that changed at the same time, such as a promotion, a stockout or the season, before trusting the number. The method and its pitfalls are covered in <a href="/blog/price-elasticity-of-demand-formula">the price elasticity of demand formula</a>.</p>
+
+<h2>Step 6: Turn Findings Into a Test List</h2>
+<table>
+  <thead>
+    <tr><th>Finding</th><th>Typical action</th><th>Example product</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>High leakage on a top earner</td><td>Tighten discount codes, end evergreen sales</td><td>Hoodie</td></tr>
+    <tr><td>Most sales only at a discount</td><td>Lower the list price to the real one, or rethink the product</td><td>Cap</td></tr>
+    <tr><td>Big profit share, low price sensitivity</td><td>Test a small price increase</td><td>T-shirt</td></tr>
+    <tr><td>Thin margin, steady demand</td><td>Review landed cost and shipping before price</td><td>Jacket</td></tr>
+    <tr><td>Healthy and stable</td><td>Leave it, re-check next quarter</td><td>Socks</td></tr>
+  </tbody>
+</table>
+<p>Change one or two prices at a time, note the date, and compare units and profit four to six weeks later. Then repeat the analysis each quarter. How often to revisit prices is covered in <a href="/blog/how-often-should-i-change-my-prices">how often you should change your prices</a>.</p>
+
+<h2>Common Mistakes in a Pricing Analysis</h2>
+<ul>
+<li><strong>Using list price instead of realized price,</strong> which hides discount leakage entirely.</li>
+<li><strong>Leaving out landed cost,</strong> which overstates every margin.</li>
+<li><strong>Ranking by revenue,</strong> which points attention at products that may earn little.</li>
+<li><strong>Reading elasticity from a sale week,</strong> which makes products look far more price-sensitive than they are.</li>
+<li><strong>Changing many prices at once,</strong> which makes it impossible to tell which change worked.</li>
+</ul>
+
+<div class="key-takeaways">
+<p class="kt-label">Key Takeaways</p>
+<ul>
+<li>A pricing analysis reviews realized price, margin, discount leakage, profit share and price response for every product.</li>
+<li>Use realized price (net revenue ÷ units), not list price, and landed cost, not supplier cost.</li>
+<li>In the five-product example, two products earned 70% of gross profit and the hoodie's discounts cost $8,100 in 90 days.</li>
+<li>Past price changes give a quick elasticity read: the T-shirt's −0.62 suggests room for a small increase.</li>
+<li>Turn findings into one or two tests at a time, then repeat the analysis each quarter.</li>
+</ul>
+</div>
+
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>What is a pricing analysis?</h3>
+<p>A pricing analysis is a review of how each product is priced and performing: what customers actually pay, the margin it earns, how much is lost to discounts, how much profit it contributes and how its sales respond to price changes. The output is a short list of price changes to test.</p>
+</div>
+<div class="faq-item">
+<h3>How do I do a pricing analysis for my Shopify store?</h3>
+<p>Export 90 days of sales by product, add list price and landed cost, then calculate realized price, gross margin, discount leakage and profit share for each product. Check how sales moved after any past price changes, and pick one or two products to test new prices on.</p>
+</div>
+<div class="faq-item">
+<h3>What is realized price?</h3>
+<p>Realized price is the average price customers actually paid for a product: net revenue after discounts divided by units sold. It is usually lower than the list price because of discount codes, sales and bundles.</p>
+</div>
+<div class="faq-item">
+<h3>What is discount leakage?</h3>
+<p>Discount leakage is the share of the list price lost to discounts, calculated as (list price − realized price) ÷ list price. High leakage on a product that isn't on a planned sale usually means codes are used too widely or the list price is set too high.</p>
+</div>
+<div class="faq-item">
+<h3>How often should I run a pricing analysis?</h3>
+<p>Quarterly works for most small stores, plus an extra review whenever costs change noticeably or a competitor makes a major price move.</p>
+</div>
+<div class="faq-item">
+<h3>Do I need software for a pricing analysis?</h3>
+<p>No. A spreadsheet handles everything in this guide for a catalog of a few hundred products. Software helps when the catalog is large, data comes from several channels, or you want price sensitivity estimated statistically for every product.</p>
+</div>
+</section>
+
+<p class="conclusion">A pricing analysis turns a price list set once at launch into decisions based on what customers actually pay and how they respond. An afternoon with your sales data each quarter is usually enough to find the leaks and the products with room to move.</p>
+`.trim(),
+  },
+  {
     slug: "prestige-pricing",
     title: "Prestige Pricing: When a Higher Price Sells More",
     excerpt:
@@ -1048,7 +1185,7 @@ export const posts: BlogPost[] = [
 <h2>Step 4: Raise Prices Where Demand Allows</h2>
 <ol>
 <li><strong>Sort products by margin and sales volume.</strong> Low-margin bestsellers are often the biggest opportunity, because a small increase applies to a lot of units.</li>
-<li><strong>Estimate each product's price sensitivity.</strong> Products with few substitutes, strong reviews or loyal repeat buyers usually tolerate a rise; commodity products listed by many sellers usually don't.</li>
+<li><strong>Estimate each product's price sensitivity.</strong> Products with few substitutes, strong reviews or loyal repeat buyers usually tolerate a rise; commodity products listed by many sellers usually don't. A full <a href="/blog/pricing-analysis">pricing analysis</a> shows which of your products fall into each group.</li>
 <li><strong>Raise in small steps on the most promising products first.</strong> 3% to 8% is a common first move. Watch units and profit for a few weeks.</li>
 <li><strong>Keep the products that can't move where they are.</strong> Fix their margin through cost, shipping or bundling instead.</li>
 </ol>
@@ -3004,7 +3141,7 @@ export const posts: BlogPost[] = [
 <h2>How to Decide Which Type of Pricing Software You Need</h2>
 <p>Most stores don't need all three categories at once. Work through these steps in order and stop at the first one that describes your biggest gap.</p>
 <ol>
-<li><strong>Check whether you know your real margin per product.</strong> If you can't say, after fees, shipping, discounts and returns, what each product actually earns you, start with pricing analytics or even a good margin spreadsheet. Every other decision depends on this number.</li>
+<li><strong>Check whether you know your real margin per product.</strong> If you can't say, after fees, shipping, discounts and returns, what each product actually earns you, start with pricing analytics or even a good margin spreadsheet (a step-by-step method is in <a href="/blog/pricing-analysis">how to do a pricing analysis</a>). Every other decision depends on this number.</li>
 <li><strong>Check how directly shoppers compare your products.</strong> If you resell identical, branded items that appear on marketplaces and comparison sites, you need to know where competitors sit. Pricing intelligence belongs on your list.</li>
 <li><strong>Check whether you've been changing prices without knowing the result.</strong> If you raise or cut prices and can't tell whether profit went up, you need optimization: something that reads how each product responds to price.</li>
 <li><strong>Check your data.</strong> Optimization needs sales history with some price variation. If most products have never changed price, <a href="/blog/how-much-sales-history-for-elasticity-pricing">how much sales history you need</a> covers the thresholds, and a customer price survey can fill the gap in the meantime.</li>
