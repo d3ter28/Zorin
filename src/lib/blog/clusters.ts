@@ -127,6 +127,7 @@ export const clusters: Cluster[] = [
     postSlugs: [
       "ecommerce-pricing-strategy-the-complete-guide",
       "pricing-analysis",
+      "pricing-kpis",
       "value-based-pricing",
       "everyday-low-pricing-vs-high-low-pricing",
       "ecommerce-pricing-strategy-by-growth-stage",

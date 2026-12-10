@@ -24,6 +24,140 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "pricing-kpis",
+    title: "Pricing KPIs: 7 Metrics Every Online Store Needs",
+    excerpt:
+      "The 7 pricing KPIs to track monthly, with formulas: realized price, price realization, discount penetration, margin, profit per visitor, price index.",
+    date: "2026-12-11",
+    readingTime: "6 min read",
+    category: "Pricing Strategy",
+    author: {
+      name: "Dexter",
+      bio: "Dexter writes practical pricing guides for ecommerce sellers at Zorin.",
+    },
+    content: `
+<p class="intro">The pricing KPIs an online store should track are the ones that show whether your prices are holding and earning: realized price, price realization rate, discount penetration, gross margin, gross profit per visitor, price index against competitors, and price elasticity for your main products. Revenue alone can't tell you this, because revenue can rise while discounts quietly eat the profit. Track these monthly, on one sheet, and you'll see pricing problems weeks before they show up in the bank account.</p>
+
+<h2>Why Revenue Isn't a Pricing KPI</h2>
+<p>Revenue mixes price and volume together. A store can grow revenue by discounting harder, selling more units at a worse price, and end the month with less profit. Pricing KPIs separate the two, so you can see whether the price customers actually pay is holding up. That matters because pricing gains are fragile: <a href="https://www.simon-kucher.com/en/insights/global-pricing-study-2025" target="_blank" rel="noopener noreferrer">Simon-Kucher's Global Pricing Study 2025</a> found companies realize less than half of the price increases they plan. Tracking what customers actually pay is how you see that gap in your own store.</p>
+
+<h2>The 7 Pricing KPIs</h2>
+<table>
+  <thead>
+    <tr><th>KPI</th><th>Formula</th><th>What it tells you</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Realized price</td><td>Net revenue ÷ units sold</td><td>What customers actually pay on average</td></tr>
+    <tr><td>Price realization rate</td><td>Realized price ÷ list price</td><td>How much of your list price survives discounts</td></tr>
+    <tr><td>Discount penetration</td><td>Discounted orders ÷ all orders</td><td>How often customers pay less than list</td></tr>
+    <tr><td>Gross margin</td><td>(Net revenue − cost of goods) ÷ net revenue</td><td>What share of each sale you keep</td></tr>
+    <tr><td>Gross profit per visitor</td><td>Gross profit ÷ store visitors</td><td>Price and conversion combined in one number</td></tr>
+    <tr><td>Price index</td><td>Your price ÷ average competitor price × 100</td><td>Where you sit against the market (100 = parity)</td></tr>
+    <tr><td>Price elasticity</td><td>% change in units ÷ % change in price</td><td>How sensitive each product's sales are to price</td></tr>
+  </tbody>
+</table>
+
+<h3>1. Realized price</h3>
+<p>The average price customers actually paid, after codes, sales and bundle discounts. Track it per product and for the store overall. It is the foundation for every other pricing KPI.</p>
+
+<h3>2. Price realization rate</h3>
+<p>Realized price as a percentage of list price. A rate of 95% means 5% of the list price is lost to discounts. Watch the trend: a slow slide usually means discount codes are spreading further than intended.</p>
+
+<h3>3. Discount penetration</h3>
+<p>The share of orders that used any discount. When this climbs, customers are learning to wait for a deal, and your effective price is drifting down even if the list price never moves. How to keep promotions from becoming permanent is covered in <a href="/blog/how-to-run-a-sale-without-wrecking-your-margin">how to run a sale without wrecking your margin</a>.</p>
+
+<h3>4. Gross margin</h3>
+<p>The share of net revenue left after the landed cost of goods. Measure it on realized prices, not list prices. For the formulas, see <a href="/blog/margin-vs-markup">margin vs markup</a>.</p>
+
+<h3>5. Gross profit per visitor</h3>
+<p>Gross profit divided by store visitors. It is the single best number for judging a price change, because a higher price can lower conversion while raising profit per order. If this number rises, the change worked, whatever happened to conversion rate.</p>
+
+<h3>6. Price index</h3>
+<p>Your price divided by the average competitor price for the same or comparable products, times 100. Above 100 means you're priced above the market. It's only meaningful for products shoppers can actually compare; for own-brand products, skip it.</p>
+
+<h3>7. Price elasticity</h3>
+<p>How much a product's sales change when its price changes. You don't need it monthly for every product, but for your top sellers it tells you whether a price change is likely to help or hurt. See <a href="/blog/price-elasticity-of-demand-formula">the price elasticity of demand formula</a> for the calculation.</p>
+
+<h2>Worked Example: Revenue Up, Profit Down</h2>
+<p>A store sells a $40 product line. Here are its pricing KPIs for two months:</p>
+<table>
+  <thead>
+    <tr><th>KPI</th><th>October</th><th>November</th><th>Change</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Revenue</td><td>$48,000</td><td>$50,400</td><td>+5.0%</td></tr>
+    <tr><td>Units sold</td><td>1,300</td><td>1,450</td><td>+11.5%</td></tr>
+    <tr><td>Realized price</td><td>$36.92</td><td>$34.76</td><td>−5.9%</td></tr>
+    <tr><td>Price realization rate</td><td>92.3%</td><td>86.9%</td><td>−5.4 pts</td></tr>
+    <tr><td>Discount penetration</td><td>40.0%</td><td>55.1%</td><td>+15.1 pts</td></tr>
+    <tr><td>Gross profit</td><td>$28,500</td><td>$27,925</td><td>−2.0%</td></tr>
+    <tr><td>Gross margin</td><td>59.4%</td><td>55.4%</td><td>−4.0 pts</td></tr>
+    <tr><td>Gross profit per visitor</td><td>$0.68</td><td>$0.59</td><td>−12.5%</td></tr>
+    <tr><td>Price index</td><td>97.6</td><td>103.9</td><td>+6.3</td></tr>
+  </tbody>
+</table>
+<p>On revenue alone, November looks like a good month. The pricing KPIs say otherwise:</p>
+<ol>
+<li><strong>More than half of orders used a discount,</strong> up from 40%, so the realized price fell almost $2.20 a unit.</li>
+<li><strong>Unit costs rose</strong> from $15.00 to $15.50 at the same time, squeezing margin from both sides.</li>
+<li><strong>A competitor cut their price</strong> to an average of $38.50, so the store's $40 list price moved from slightly below the market to above it. The extra discounting may have been a reaction to that.</li>
+<li><strong>Profit per visitor fell 12.5%,</strong> the clearest sign that the month earned less from the same kind of traffic.</li>
+</ol>
+<p>The fix isn't obvious from revenue, but it is from the KPIs: rein in the codes, decide deliberately whether to respond to the competitor (see <a href="/blog/competitor-undercutting-your-prices">what to do when a competitor undercuts you</a>), and price the cost increase into the product.</p>
+
+<h2>How to Set Up a Monthly Pricing Dashboard</h2>
+<ol>
+<li><strong>Export last month's orders</strong> with discounts, plus visitor numbers from your analytics.</li>
+<li><strong>Calculate the seven KPIs</strong> for the store and for your top 10 products by gross profit.</li>
+<li><strong>Put this month next to last month</strong> and the same month last year, so seasonal swings don't mislead you.</li>
+<li><strong>Set alert thresholds,</strong> for example realization rate falling more than 3 points, or discount penetration rising above 50%.</li>
+<li><strong>Write one line of explanation per change,</strong> such as a sale, a cost increase or a competitor move, so the dashboard builds a history of cause and effect.</li>
+</ol>
+<p>For a deeper one-off review of every product, run a full <a href="/blog/pricing-analysis">pricing analysis</a> each quarter.</p>
+
+<div class="key-takeaways">
+<p class="kt-label">Key Takeaways</p>
+<ul>
+<li>Revenue mixes price and volume, so it can rise while profit falls; pricing KPIs separate the two.</li>
+<li>Track realized price, price realization rate, discount penetration, gross margin, gross profit per visitor, price index and elasticity for top sellers.</li>
+<li>Simon-Kucher found companies realize less than half of the price increases they plan.</li>
+<li>In the worked example, revenue rose 5% while gross profit fell 2% and profit per visitor fell 12.5%, driven by discount penetration rising from 40% to 55%.</li>
+<li>Review the KPIs monthly against last month and last year, with alert thresholds and a one-line explanation per change.</li>
+</ul>
+</div>
+
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>What are pricing KPIs?</h3>
+<p>Pricing KPIs are metrics that show how well your prices hold and earn: realized price, price realization rate, discount penetration, gross margin, gross profit per visitor, price index and price elasticity. Together they show whether price, not just volume, is working.</p>
+</div>
+<div class="faq-item">
+<h3>What is price realization?</h3>
+<p>Price realization is the share of your list price customers actually pay, calculated as realized price divided by list price. A 90% realization rate means 10% of the list price is lost to discounts and promotions.</p>
+</div>
+<div class="faq-item">
+<h3>What is discount penetration?</h3>
+<p>Discount penetration is the share of orders that used a discount. Rising discount penetration usually means customers are waiting for deals, which lowers your effective price even if the list price is unchanged.</p>
+</div>
+<div class="faq-item">
+<h3>What is a price index?</h3>
+<p>A price index compares your price with the average competitor price for comparable products, multiplied by 100. A value of 100 means parity, above 100 means you're more expensive, below 100 means cheaper.</p>
+</div>
+<div class="faq-item">
+<h3>What is the most important pricing KPI?</h3>
+<p>Gross profit per visitor is the best single measure, because it combines price, margin and conversion. If a price change raises profit per visitor, it worked, even if conversion rate dipped.</p>
+</div>
+<div class="faq-item">
+<h3>How often should I review pricing KPIs?</h3>
+<p>Monthly for the store and your top products, compared with the previous month and the same month last year. Run a deeper product-by-product pricing analysis quarterly.</p>
+</div>
+</section>
+
+<p class="conclusion">Pricing KPIs turn "sales were up" into a clear picture of whether your prices are actually earning. Seven numbers on one sheet each month are enough to catch discount creep, margin squeeze and competitor moves early.</p>
+`.trim(),
+  },
+  {
     slug: "pricing-analysis",
     title: "How to Do a Pricing Analysis for Your Online Store",
     excerpt:
@@ -107,7 +241,7 @@ export const posts: BlogPost[] = [
     <tr><td>Healthy and stable</td><td>Leave it, re-check next quarter</td><td>Socks</td></tr>
   </tbody>
 </table>
-<p>Change one or two prices at a time, note the date, and compare units and profit four to six weeks later. Then repeat the analysis each quarter. How often to revisit prices is covered in <a href="/blog/how-often-should-i-change-my-prices">how often you should change your prices</a>.</p>
+<p>Change one or two prices at a time, note the date, and compare units and profit four to six weeks later. Then repeat the analysis each quarter, and track the headline <a href="/blog/pricing-kpis">pricing KPIs</a> monthly in between. How often to revisit prices is covered in <a href="/blog/how-often-should-i-change-my-prices">how often you should change your prices</a>.</p>
 
 <h2>Common Mistakes in a Pricing Analysis</h2>
 <ul>
@@ -3109,7 +3243,7 @@ export const posts: BlogPost[] = [
 
 <h2>What Pricing Analytics Software Actually Does</h2>
 <p>Pricing analytics software, sometimes sold as pricing insights software or price analysis software, looks inward. It pulls in your own orders, costs and discount usage and shows you where margin is going: which products are discounted most, which coupon codes stack, which categories carry the lowest real margin after fees and returns.</p>
-<p>It's diagnostic. A good analytics dashboard might show that your average realized price on a product sits well below list because of stacked codes, or that one category's margin collapsed after shipping rates rose. What it won't tell you is what the price should be instead. That decision stays with you.</p>
+<p>It's diagnostic, built around <a href="/blog/pricing-kpis">pricing KPIs</a> like realized price and discount penetration. A good analytics dashboard might show that your average realized price on a product sits well below list because of stacked codes, or that one category's margin collapsed after shipping rates rose. What it won't tell you is what the price should be instead. That decision stays with you.</p>
 <p>Pricing analytics is the right first tool when you suspect you're losing margin but can't see where: lots of discount codes, several sales channels, or costs that change often.</p>
 
 <h2>What Price Optimization Software Adds</h2>
