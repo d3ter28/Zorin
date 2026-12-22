@@ -20,6 +20,7 @@ export const clusters: Cluster[] = [
       "elastic-vs-inelastic-demand-whats-the-difference",
       "price-elasticity-of-demand-formula",
       "cross-price-elasticity-of-demand",
+      "price-elasticity-of-supply",
       "how-to-calculate-price-elasticity-for-your-shopify-store",
       "how-to-calculate-price-elasticity-for-your-woocommerce-store",
       "how-to-know-if-your-prices-are-too-high-or-too-low",

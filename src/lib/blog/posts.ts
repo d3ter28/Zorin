@@ -24,6 +24,110 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "price-elasticity-of-supply",
+    title: "Price Elasticity of Supply: Formula & Examples",
+    excerpt:
+      "Price elasticity of supply measures how much output changes when price changes. The formula, worked examples, what drives it, and why sellers care.",
+    date: "2026-12-22",
+    readingTime: "5 min read",
+    category: "Education",
+    author: {
+      name: "Dexter",
+      bio: "Dexter writes practical pricing guides for ecommerce sellers at Zorin.",
+    },
+    content: `
+<p class="intro">Price elasticity of supply measures how much the quantity sellers produce or offer changes when the price changes. The formula is the percentage change in quantity supplied divided by the percentage change in price. A result above 1 means supply is elastic (producers can ramp up easily), below 1 means it is inelastic (output is hard to increase quickly). For an online store it explains why some products get scarce and expensive when demand jumps while others just sell more at the same price.</p>
+
+<h2>What Price Elasticity of Supply Measures</h2>
+<p>Price elasticity of demand looks at buyers: how much less they buy when the price rises. Price elasticity of supply looks at the other side of the market: how much more producers make and offer when the price rises. The two are calculated the same way, but supply elasticity is almost always positive, because a higher price makes producing more worthwhile. The <a href="https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply" target="_blank" rel="noopener noreferrer">OpenStax Principles of Economics</a> text covers both measures side by side if you want the textbook treatment; the demand side is explained in <a href="/blog/what-does-price-elasticity-actually-mean">what price elasticity actually means</a>.</p>
+
+<h2>The Formula</h2>
+<p><strong>Price elasticity of supply (PES) = % change in quantity supplied ÷ % change in price</strong></p>
+<p>Percentage change is the new value minus the old value, divided by the old value. For larger changes the midpoint method, dividing by the average of the old and new values, gives the same answer whichever direction the price moves. The calculation steps are the same as in <a href="/blog/price-elasticity-of-demand-formula">the price elasticity of demand formula</a>.</p>
+
+<h2>How to Read the Result</h2>
+<table>
+  <thead>
+    <tr><th>PES</th><th>Type</th><th>What it means</th><th>Example</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>0</td><td>Perfectly inelastic</td><td>Quantity can't change at all</td><td>An original painting, a sold-out concert's seats</td></tr>
+    <tr><td>Between 0 and 1</td><td>Inelastic</td><td>Output rises less than the price</td><td>Handmade goods, fresh produce mid-season, housing in land-constrained cities</td></tr>
+    <tr><td>Exactly 1</td><td>Unit elastic</td><td>Output rises by the same percentage as price</td><td>A theoretical midpoint</td></tr>
+    <tr><td>Above 1</td><td>Elastic</td><td>Output rises more than the price</td><td>Mass-manufactured goods with spare capacity, print-on-demand, digital products</td></tr>
+  </tbody>
+</table>
+
+<h2>Worked Examples</h2>
+<h3>Elastic supply: a manufactured accessory</h3>
+<p>A factory makes phone cases. When the wholesale price it can get rises from $10 to $12 (+20%), it adds a shift and increases output from 1,000 to 1,300 units a week (+30%).</p>
+<p>PES = 30% ÷ 20% = <strong>1.5</strong>. Supply is elastic: the factory has spare capacity and cheap inputs, so higher prices quickly bring more product to market.</p>
+
+<h3>Inelastic supply: a handmade product</h3>
+<p>A maker sells hand-thrown mugs. Demand grows and the price rises from $40 to $48 (+20%), but working longer hours only lifts output from 100 to 105 mugs a month (+5%).</p>
+<p>PES = 5% ÷ 20% = <strong>0.25</strong>. Supply is inelastic: each mug takes skilled time that can't be added quickly, so the extra demand mostly shows up as a higher price, not more mugs.</p>
+
+<h2>What Makes Supply Elastic or Inelastic</h2>
+<ol>
+<li><strong>Spare capacity.</strong> A business running below full capacity can ramp up cheaply; one at full stretch can't.</li>
+<li><strong>Time.</strong> Supply is usually inelastic in the short run and more elastic in the long run, once new equipment, staff or suppliers can be added.</li>
+<li><strong>Input availability.</strong> If materials or skilled labor are scarce, supply stays inelastic however high the price goes.</li>
+<li><strong>Storage and inventory.</strong> Goods that can be stockpiled can be released when prices rise; perishable goods can't.</li>
+<li><strong>Fixed resources.</strong> Some supply is physically limited. Albert Saiz's study of US housing in the <a href="https://econpapers.repec.org/RePEc:oup:qjecon:v:125:y:2010:i:3:p:1253-1296." target="_blank" rel="noopener noreferrer">Quarterly Journal of Economics</a> used satellite data on terrain and water to measure developable land, and found that metro areas known for inelastic housing supply were mostly those severely constrained by geography.</li>
+</ol>
+
+<h2>Why It Matters for Online Sellers</h2>
+<ul>
+<li><strong>It predicts price spikes.</strong> When demand jumps for a product with inelastic supply, such as a limited edition, a seasonal crop or a handmade line, prices rise sharply because extra units can't appear quickly. With elastic supply, more units appear and prices stay stable.</li>
+<li><strong>It shapes your pricing power.</strong> If you sell something competitors can produce easily and cheaply (elastic supply), high prices attract new sellers and don't last. If your supply is constrained and hard to copy, you can hold a higher price longer.</li>
+<li><strong>It affects your own stock plan.</strong> Print-on-demand and dropshipped products have very elastic supply; you can sell more without holding stock. Made-to-order or imported goods with long lead times are inelastic in the short run, so a demand spike means stockouts or a price rise, not instant extra sales.</li>
+<li><strong>It explains supplier price moves.</strong> If your supplier's own supply is inelastic, a surge in demand from other buyers can push up your costs quickly. Knowing which inputs are constrained tells you where cost increases are most likely.</li>
+</ul>
+<p>Most pricing decisions in a store still turn on the demand side. How strongly your customers react to price, and why that varies by product, is covered in <a href="/blog/why-do-some-products-have-more-elastic-demand-than-others">why some products have more elastic demand than others</a>.</p>
+
+<div class="key-takeaways">
+<p class="kt-label">Key Takeaways</p>
+<ul>
+<li>Price elasticity of supply = % change in quantity supplied ÷ % change in price.</li>
+<li>Above 1 is elastic (output responds strongly), below 1 is inelastic (output is hard to increase).</li>
+<li>In the examples, a factory with spare capacity scores 1.5 while a handmade maker scores 0.25.</li>
+<li>Supply is more elastic with spare capacity, available inputs, storable goods and more time to adjust.</li>
+<li>For online sellers, inelastic supply means demand spikes become price rises and stockouts; elastic supply means more units at stable prices.</li>
+</ul>
+</div>
+
+<section class="faq">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<h3>What is price elasticity of supply?</h3>
+<p>Price elasticity of supply measures how responsive the quantity producers supply is to a change in price. It is calculated as the percentage change in quantity supplied divided by the percentage change in price.</p>
+</div>
+<div class="faq-item">
+<h3>What is the formula for price elasticity of supply?</h3>
+<p>PES = % change in quantity supplied ÷ % change in price. For example, if price rises 20% and quantity supplied rises 30%, the elasticity of supply is 1.5.</p>
+</div>
+<div class="faq-item">
+<h3>What does it mean if supply is inelastic?</h3>
+<p>It means quantity supplied changes by a smaller percentage than price, so producers can't quickly increase output. Handmade goods, fresh produce and housing in land-constrained cities are common examples.</p>
+</div>
+<div class="faq-item">
+<h3>What factors affect price elasticity of supply?</h3>
+<p>Spare production capacity, time to adjust, availability of inputs and labor, whether goods can be stored, and whether key resources like land are physically limited.</p>
+</div>
+<div class="faq-item">
+<h3>Why is supply more elastic in the long run?</h3>
+<p>Over time producers can add equipment, hire and train staff, find new suppliers and build new facilities, so a higher price brings a bigger increase in output than it can in the short run.</p>
+</div>
+<div class="faq-item">
+<h3>What is the difference between price elasticity of supply and demand?</h3>
+<p>Elasticity of demand measures how much buyers change the quantity they purchase when price changes, and is usually negative. Elasticity of supply measures how much producers change the quantity they offer, and is usually positive.</p>
+</div>
+</section>
+
+<p class="conclusion">Price elasticity of supply is the other half of how markets respond to price. For an online seller it explains when demand spikes turn into price rises and stockouts, and when they simply turn into more sales.</p>
+`.trim(),
+  },
+  {
     slug: "pricing-kpis",
     title: "Pricing KPIs: 7 Metrics Every Online Store Needs",
     excerpt:
@@ -2011,7 +2115,7 @@ export const posts: BlogPost[] = [
       bio: "Dexter writes practical pricing guides for ecommerce sellers at Zorin.",
     },
     content: `
-<p class="intro">Cross price elasticity of demand measures how much the demand for one product changes when the price of a different product changes. The formula is the percentage change in quantity demanded of product A divided by the percentage change in the price of product B. A positive result means the two are substitutes (a rival's price cut pulls sales away from you), a negative result means they are complements (cheaper printers sell more ink), and a result near zero means they are unrelated.</p>
+<p class="intro">Cross price elasticity of demand measures how much the demand for one product changes when the price of a different product changes. (Its counterpart on the producer side is <a href="/blog/price-elasticity-of-supply">price elasticity of supply</a>.) The formula is the percentage change in quantity demanded of product A divided by the percentage change in the price of product B. A positive result means the two are substitutes (a rival's price cut pulls sales away from you), a negative result means they are complements (cheaper printers sell more ink), and a result near zero means they are unrelated.</p>
 
 <h2>What Cross Price Elasticity of Demand Measures</h2>
 <p>Ordinary <a href="/blog/what-does-price-elasticity-actually-mean">price elasticity of demand</a> looks at one product: how its sales respond when its own price moves. Cross price elasticity looks sideways. It asks how sales of your product respond when the price of something else moves, whether that is a competitor's version of the same item or another product in your own catalog.</p>
@@ -8527,7 +8631,7 @@ export const posts: BlogPost[] = [
     <tr><td>Perfectly elastic</td><td>Infinite</td><td>Horizontal line</td><td>Demand disappears entirely (another theoretical extreme)</td></tr>
   </tbody>
 </table>
-<p>Almost every real product sits in one of the two "relatively" rows. The extremes are useful for intuition, not for pricing.</p>
+<p>Almost every real product sits in one of the two "relatively" rows. (The same five categories apply on the producer side too, as <a href="/blog/price-elasticity-of-supply">price elasticity of supply</a>.) The extremes are useful for intuition, not for pricing.</p>
 
 <h2>12 Examples of Elastic and Inelastic Goods</h2>
 <p>Here's where some real, measured products land. Each figure comes from published research, compiled with full citations in our <a href="/research/price-elasticity-by-category">price elasticity by category</a> reference:</p>
